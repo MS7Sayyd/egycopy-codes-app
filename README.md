@@ -2,6 +2,6 @@
 
 تطبيق إيجي كوبي للأكواد على الموبايل.
 
-**تحميل أحدث نسخة:** من صفحة [Releases](../../releases/latest)
+**تحميل أحدث نسخة:** [EgyCopyCodes.apk](../../releases/latest/download/EgyCopyCodes.apk)
 
-الملف: `EgyCopyCodes-v1.0.1.apk`
+اللينك ده بيفضل شغال مع كل نسخة جديدة — بيوصل دايماً لآخر إصدار.
